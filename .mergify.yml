@@ -1,0 +1,6 @@
+commands_restrictions:
+  queue:
+    conditions:
+      - sender = @par95027
+queue_rules:
+  - name: default
